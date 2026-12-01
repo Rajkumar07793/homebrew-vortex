@@ -5,10 +5,13 @@ Official Homebrew tap for **VORTEX** — a free, open-source native Swift macOS 
 ## Install
 
 ```zsh
-brew install --cask --no-quarantine Rajkumar07793/vortex/vortex
+brew install --cask Rajkumar07793/vortex/vortex
 ```
 
-*(Note: `--no-quarantine` skips the Gatekeeper quarantine prompt for the ad-hoc signed beta build.)*
+> **Beta Note:** Because this beta build is ad-hoc signed, allow it in **System Settings → Privacy & Security → Open Anyway** or run:
+> ```zsh
+> xattr -dr com.apple.quarantine /Applications/MacCleaner.app
+> ```
 
 ## Upgrade
 
