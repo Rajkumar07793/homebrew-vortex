@@ -10,7 +10,7 @@ brew install --cask Rajkumar07793/vortex/vortex
 
 > **Beta Note:** Because this beta build is ad-hoc signed, allow it in **System Settings → Privacy & Security → Open Anyway** or run:
 > ```zsh
-> xattr -dr com.apple.quarantine /Applications/MacCleaner.app
+> xattr -dr com.apple.quarantine /Applications/VORTEX.app
 > ```
 
 ## Upgrade

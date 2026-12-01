@@ -1,6 +1,6 @@
 cask "vortex" do
   version "1.0"
-  sha256 "f42f424e341f9a8de7b49a8392655e57b105666ad7fe82fe93fb3cab7bdf6859"
+  sha256 "d93d8905c911dfc9d19137a88e967f6317da3e5a9274a36e21f1828eb070a090"
 
   url "https://github.com/Rajkumar07793/MacCleaner/releases/download/v#{version}/VORTEX-beta.dmg"
   name "VORTEX"
@@ -9,7 +9,7 @@ cask "vortex" do
 
   depends_on macos: ">= :sonoma"
 
-  app "MacCleaner.app"
+  app "VORTEX.app"
 
   zap trash: [
     "~/Library/Application Support/MacCleaner",
